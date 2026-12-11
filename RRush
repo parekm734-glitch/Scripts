@@ -1,4 +1,4 @@
---[[ Protected by Lua Guard ]]
+--[[ Protected by seraphobf ]]
 
 ( function (...) local _IllIlIlIII=( function (v0,v1,v2,v3) local _lIlIIlllll={} return function (v5) local _IIIllIllIl=_lIlIIlllll[v5] if _IIIllIllIl==nil then local _lIIlllllll=v3[v5] local _lIlIIllIll={} for v9=0x1,#_lIIlllllll[0x1] do _lIlIIllIll[v9]=v1((v0(_lIIlllllll[0x1],v9)-_lIIlllllll[0x2]-v9*_lIIlllllll[0x3])%0x100) end
  _IIIllIllIl=v2(_lIlIIllIll)_lIlIIlllll[v5]=_IIIllIllIl end
